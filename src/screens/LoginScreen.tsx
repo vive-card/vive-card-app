@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
   Alert,
+  Image,
   KeyboardAvoidingView,
   Linking,
   Modal,
@@ -2738,33 +2739,12 @@ export default function LoginScreen({ navigation }: any) {
           >
             <View style={styles.wrap}>
               <View style={styles.brand}>
-                <View
-                  style={
-                    styles.brandLogo
-                  }
-                >
-                  <View
-                    style={
-                      styles.brandLogoInner
-                    }
-                  />
-
-                  <View
-                    style={
-                      styles.brandLogoCut
-                    }
-                  />
-                </View>
-
-                <Text
-                  style={
-                    styles.brandTitle
-                  }
-                >
-                  VIVE CARD
-                </Text>
-              </View>
-
+  <Image
+    source={require("../../assets/logo-vivecard.png.jpeg")}
+    style={styles.brandImage}
+    resizeMode="contain"
+  />
+</View>
               <View style={styles.card}>
                 <View style={styles.pill}>
                   <Text
